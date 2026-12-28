@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "PayNudge",
+    "slug": "paynudge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": { "package": "com.paynudge.app" }
+  }
+}
